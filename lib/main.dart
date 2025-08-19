@@ -60,6 +60,36 @@ class _MyHomePageState extends State<MyHomePage> {
               '$_counter',
               style: Theme.of(context).textTheme.headlineMedium,
             ),
+            SizedBox(height: 20),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+              children: [
+                ElevatedButton(
+                  onPressed: () {
+                    setState(() {
+                      _counter--;
+                    });
+                  },
+                  child: Text('-'),
+                ),
+                ElevatedButton(
+                  onPressed: () {
+                    setState(() {
+                      _counter = 0;
+                    });
+                  },
+                  child: Text('Reset'),
+                ),
+                ElevatedButton(
+                  onPressed: () {
+                    setState(() {
+                      _counter++;
+                    });
+                  },
+                  child: Text('+'),
+                ),
+              ],
+            ),
           ],
         ),
       ),
